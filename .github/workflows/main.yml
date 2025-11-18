@@ -23,9 +23,3 @@ jobs:
         with:
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/qod:docker-ci-setup
-
-        run: |
-
-          echo Add other actions to build,
-
-          echo test, and deploy your project.
